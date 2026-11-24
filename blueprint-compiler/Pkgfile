@@ -8,6 +8,7 @@ makedepends=(python-gobject)
 
 name=blueprint-compiler
 version=0.22.2
+release=2
 
 source=(https://gitlab.gnome.org/GNOME/blueprint-compiler/-/archive/v$version/$name-v$version.tar.gz)
 
