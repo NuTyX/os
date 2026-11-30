@@ -328,7 +328,7 @@ drwxr-xr-x	root/root	usr/share/wireplumber/scripts/device/
 drwxr-xr-x	root/root	usr/share/wireplumber/scripts/lib/
 -rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/audio-group-utils.lua
 -rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/common-utils.lua
--rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/device-info-cache.lua
+-rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/device-utils.lua
 -rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/filter-utils.lua
 -rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/monitor-utils.lua
 -rw-r--r--	root/root	usr/share/wireplumber/scripts/lib/profile-utils.lua
