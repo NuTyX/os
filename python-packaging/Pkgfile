@@ -10,8 +10,7 @@ name=python-packaging
 _name="packaging"
 alias=(${_name})
 
-version=26.3
-release=3
+version=26.4
 
 makedepends=(python-flit-core)
 
