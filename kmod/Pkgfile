@@ -12,7 +12,7 @@ makedepends=(meson ninja glibc zlib xz zstd openssl)
 PKGMK_GROUPS=(devel doc man)
 
 name=kmod
-version=34.3
+version=34.4
 
 source=(http://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-$version.tar.xz )
 PKGMK_MESON_OPTIONS="-Dmoduledir=/usr/lib/modules --sbindir=/usr/bin \
