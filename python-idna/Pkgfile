@@ -1,8 +1,8 @@
 description="Internationalized Domain Names in Applications (IDNA)"
 url="https://github.com/kjd/idna"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 makedepends=(python-setuptools python-wheel python-flit-core)
 
@@ -10,8 +10,7 @@ name=python-idna
 _name="idna"
 alias=(${_name})
 
-version=3.20
-release=2
+version=3.21
 
 source=(https://github.com/kjd/idna/archive/v$version.tar.gz)
 
