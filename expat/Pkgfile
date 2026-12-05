@@ -7,7 +7,7 @@ contributors="Tnut"
 set=(core)
 
 name=expat
-version=2.10.0
+version=2.11.0
 
 source=(https://github.com/libexpat/libexpat/releases/download/R_${version//./_}/$name-$version.tar.xz)
 
