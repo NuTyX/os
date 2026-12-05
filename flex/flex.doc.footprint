@@ -1,7 +1,7 @@
 drwxr-xr-x	root/root	usr/share/doc/
-drwxr-xr-x	root/root	usr/share/doc/flex-2.7.1/
--rw-r--r--	root/root	usr/share/doc/flex-2.7.1/AUTHORS
--rw-r--r--	root/root	usr/share/doc/flex-2.7.1/COPYING
--rw-r--r--	root/root	usr/share/doc/flex-2.7.1/NEWS
--rw-r--r--	root/root	usr/share/doc/flex-2.7.1/ONEWS
--rw-r--r--	root/root	usr/share/doc/flex-2.7.1/README.md
+drwxr-xr-x	root/root	usr/share/doc/flex/
+-rw-r--r--	root/root	usr/share/doc/flex/AUTHORS
+-rw-r--r--	root/root	usr/share/doc/flex/COPYING
+-rw-r--r--	root/root	usr/share/doc/flex/NEWS
+-rw-r--r--	root/root	usr/share/doc/flex/ONEWS
+-rw-r--r--	root/root	usr/share/doc/flex/README.md

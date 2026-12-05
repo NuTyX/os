@@ -4,13 +4,13 @@ url="https://flex.sourceforge.net"
 license="Custom"
 
 maintainer="Will Estes,John Millaway,Aaron Stone,Vern Paxson,Van Jacobson,Jef Poskanzer,Kevin Gong,Vern Paxson"
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 makedepends=(m4)
 
 name=flex
-version=2.7.1
+version=2.7.12
 
 set=(devel core)
 
@@ -21,7 +21,7 @@ build()
 cd flex-$version
 
 ./configure --prefix=/usr \
---docdir=/usr/share/doc/flex-$version
+--docdir=/usr/share/doc/$name
 
 make
 make -k check||true
@@ -29,5 +29,6 @@ make -k check||true
 make DESTDIR=$PKG install
 
 ln -sv flex $PKG/usr/bin/lex
+ln -sv flex.1 $PKG/usr/share/man/man1/lex.1
 
 }
