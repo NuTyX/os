@@ -88,6 +88,7 @@ drwxr-xr-x	root/root	usr/share/doc/openssl/designs/quic-design/server/
 -rw-r--r--	root/root	usr/share/doc/openssl/dir-locals.example.el
 -rw-r--r--	root/root	usr/share/doc/openssl/fingerprints.txt
 drwxr-xr-x	root/root	usr/share/doc/openssl/html/
+-r--r--r--	root/root	usr/share/doc/openssl/html/.htmldocs.files
 -rw-r--r--	root/root	usr/share/doc/openssl/html/.htmldocs.stamp (EMPTY)
 drwxr-xr-x	root/root	usr/share/doc/openssl/html/man1/
 -rw-r--r--	root/root	usr/share/doc/openssl/html/man1/CA.pl.html
@@ -1086,6 +1087,7 @@ drwxr-xr-x	root/root	usr/share/doc/openssl/life-cycles/
 -rw-r--r--	root/root	usr/share/doc/openssl/life-cycles/pkey.dot
 -rw-r--r--	root/root	usr/share/doc/openssl/life-cycles/rand.dot
 drwxr-xr-x	root/root	usr/share/doc/openssl/man/
+-r--r--r--	root/root	usr/share/doc/openssl/man/.mandocs.files
 -rw-r--r--	root/root	usr/share/doc/openssl/man/.mandocs.stamp (EMPTY)
 drwxr-xr-x	root/root	usr/share/doc/openssl/man/man1/
 -r--r--r--	root/root	usr/share/doc/openssl/man/man1/CA.pl.1
