@@ -7,8 +7,8 @@ packager="spiky <spiky@nutyx.org>"
 contributors="Tnut"
 
 name=astyle
-version=3.6.19
-_version=3.6.13
+version=3.6.29
+_version=3.6.29
 
 source=(https://sourceforge.net/projects/astyle/files/astyle/astyle%203.6/$name-$version.tar.bz2)
 
