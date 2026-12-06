@@ -1,12 +1,13 @@
 description="gtkmm is the official C++ interface for the popular GUI library GTK+."
 url="https://gitlab.gnome.org/GNOME/glibmm"
 
-packager="tnut <tnut@nutyx.org>"
+packager="spiky <spiky@nutyx.org>"
 
 makedepends=(meson ninja libsigc++ libsigc++-3 glib perl-xml-parser mm-common)
 
 name=glibmm
 version="2.66.10+2.90.0"
+release=2
 
 source=($url.git)
 build() {
