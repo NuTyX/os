@@ -1,15 +1,14 @@
 description="Perl module for processing xml document"
 url="https://metacpan.org/pod/XML::Parser"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Tnut"
 
 makedepends=(expat perl-file-sharedir-install perl-file-sharedir)
 run=(perl)
 
 name=perl-xml-parser
-version=2.59
-release=2
+version=2.61
 
 source=(http://cpan.metacpan.org/authors/id/T/TO/TODDR/XML-Parser-$version.tar.gz)
 run=(perl)
