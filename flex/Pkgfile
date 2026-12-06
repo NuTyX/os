@@ -4,13 +4,13 @@ url="https://flex.sourceforge.net"
 license="Custom"
 
 maintainer="Will Estes,John Millaway,Aaron Stone,Vern Paxson,Van Jacobson,Jef Poskanzer,Kevin Gong,Vern Paxson"
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Tnut"
 
 makedepends=(m4)
 
 name=flex
-version=2.7.12
+version=2.7.15
 
 set=(devel core)
 
