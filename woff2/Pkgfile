@@ -7,8 +7,7 @@ contributors="Fanch,Tnut"
 makedepends=(brotli git cmake ninja)
 
 name=woff2
-version=1.0.2
-release=5
+version=1.0.3
 
 source=()
 
