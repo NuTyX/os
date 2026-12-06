@@ -93,6 +93,8 @@ drwxr-xr-x	root/root	usr/share/man/man1/
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-sign.1.gz
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-tag.1.gz
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-tree.1.gz
+-rw-r--r--	root/root	usr/share/man/man1/podman-image-trust-set.1.gz
+-rw-r--r--	root/root	usr/share/man/man1/podman-image-trust-show.1.gz
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-trust.1.gz
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-umount.1.gz
 -rw-r--r--	root/root	usr/share/man/man1/podman-image-unmount.1.gz
