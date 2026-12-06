@@ -36,6 +36,11 @@ drwxr-xr-x	root/root	usr/include/gsl/
 -rw-r--r--	root/root	usr/include/gsl/gsl_const_mksa.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_const_num.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_deriv.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_deriv_constants.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_deriv_jacobian.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_deriv_params.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_deriv_stencil.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_deriv_step.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_dft_complex.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_dft_complex_float.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_dht.h
@@ -227,6 +232,7 @@ drwxr-xr-x	root/root	usr/include/gsl/
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_long.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_long_double.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_short.h
+-rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_types.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_uchar.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_uint.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_spmatrix_ulong.h
@@ -266,6 +272,6 @@ drwxr-xr-x	root/root	usr/include/gsl/
 -rw-r--r--	root/root	usr/include/gsl/gsl_version.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_wavelet.h
 -rw-r--r--	root/root	usr/include/gsl/gsl_wavelet2d.h
--rw-r--r--	root/root	usr/include/gsl/test_source.c
+-rw-r--r--	root/root	usr/include/gsl/gsl_wrstat.h
 drwxr-xr-x	root/root	usr/lib/pkgconfig/
 -rw-r--r--	root/root	usr/lib/pkgconfig/gsl.pc
