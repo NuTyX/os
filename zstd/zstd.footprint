@@ -8,7 +8,7 @@ lrwxrwxrwx	root/root	usr/bin/zstdcat -> zstd
 lrwxrwxrwx	root/root	usr/bin/zstdmt -> zstd
 drwxr-xr-x	root/root	usr/lib/
 -rw-r--r--	root/root	usr/lib/libzstd.a
-lrwxrwxrwx	root/root	usr/lib/libzstd.so -> libzstd.so.1.5.7
-lrwxrwxrwx	root/root	usr/lib/libzstd.so.1 -> libzstd.so.1.5.7
--rwxr-xr-x	root/root	usr/lib/libzstd.so.1.5.7
+lrwxrwxrwx	root/root	usr/lib/libzstd.so -> libzstd.so.1.6.0
+lrwxrwxrwx	root/root	usr/lib/libzstd.so.1 -> libzstd.so.1.6.0
+-rwxr-xr-x	root/root	usr/lib/libzstd.so.1.6.0
 drwxr-xr-x	root/root	usr/share/
