@@ -112,6 +112,31 @@ lrwxrwxrwx	root/root	usr/share/man/ko/man1/xzfgrep.1.gz -> xzgrep.1.gz
 -rw-r--r--	root/root	usr/share/man/ko/man1/xzgrep.1.gz
 -rw-r--r--	root/root	usr/share/man/ko/man1/xzless.1.gz
 -rw-r--r--	root/root	usr/share/man/ko/man1/xzmore.1.gz
+drwxr-xr-x	root/root	usr/share/man/lv/
+drwxr-xr-x	root/root	usr/share/man/lv/man1/
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzcmp.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzdiff.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzfgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzless.1.gz -> xzless.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzmadec.1.gz -> xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/lzmainfo.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/lzmore.1.gz -> xzmore.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/unlzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/unxz.1.gz -> xz.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/xzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/xzcmp.1.gz -> xzdiff.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/xzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/lv/man1/xzfgrep.1.gz -> xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xzless.1.gz
+-rw-r--r--	root/root	usr/share/man/lv/man1/xzmore.1.gz
 drwxr-xr-x	root/root	usr/share/man/man1/
 lrwxrwxrwx	root/root	usr/share/man/man1/lzcat.1.gz -> xz.1.gz
 lrwxrwxrwx	root/root	usr/share/man/man1/lzcmp.1.gz -> xzdiff.1.gz
@@ -249,3 +274,53 @@ lrwxrwxrwx	root/root	usr/share/man/uk/man1/xzfgrep.1.gz -> xzgrep.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/xzgrep.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/xzless.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/xzmore.1.gz
+drwxr-xr-x	root/root	usr/share/man/zh_CN/
+drwxr-xr-x	root/root	usr/share/man/zh_CN/man1/
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzcmp.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzdiff.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzfgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzless.1.gz -> xzless.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzmadec.1.gz -> xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/lzmainfo.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/lzmore.1.gz -> xzmore.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/unlzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/unxz.1.gz -> xz.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/xzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/xzcmp.1.gz -> xzdiff.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/xzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_CN/man1/xzfgrep.1.gz -> xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xzless.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_CN/man1/xzmore.1.gz
+drwxr-xr-x	root/root	usr/share/man/zh_TW/
+drwxr-xr-x	root/root	usr/share/man/zh_TW/man1/
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzcmp.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzdiff.1.gz -> xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzfgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzgrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzless.1.gz -> xzless.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzmadec.1.gz -> xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/lzmainfo.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/lzmore.1.gz -> xzmore.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/unlzma.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/unxz.1.gz -> xz.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/xzcat.1.gz -> xz.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/xzcmp.1.gz -> xzdiff.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xzdec.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xzdiff.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/xzegrep.1.gz -> xzgrep.1.gz
+lrwxrwxrwx	root/root	usr/share/man/zh_TW/man1/xzfgrep.1.gz -> xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xzgrep.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xzless.1.gz
+-rw-r--r--	root/root	usr/share/man/zh_TW/man1/xzmore.1.gz
