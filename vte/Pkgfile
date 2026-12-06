@@ -11,7 +11,7 @@ makedepends=(pcre2 gnutls vala gtk3 gtk4 perl-xml-parser gobject-introspection
 run=(vte.lib)
 
 name=vte
-version=0.84.1
+version=0.84.3
 tag=$version
 
 PKGMK_GROUPS=(devel lib man doc)
