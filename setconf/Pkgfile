@@ -4,8 +4,7 @@ url='http://setconf.roboticoverlords.org/'
 packager="spiky <spiky@nutyx.org>"
 
 name=setconf
-version=0.7.7
-release=2
+version=0.7.8
 
 makedepends=(python)
 run=(python)
