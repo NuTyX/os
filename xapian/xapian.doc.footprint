@@ -310,6 +310,7 @@ drwxr-xr-x	root/root	usr/share/doc/xapian-core/apidoc/html/
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/classes.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/clipboard.js
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/cluster_8h.html
+-rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/codefolding.js
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/compactor_8h.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/constants_8h.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/constinfo_8h.html
@@ -416,7 +417,6 @@ drwxr-xr-x	root/root	usr/share/doc/xapian-core/apidoc/html/
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/inherit_graph_8.png
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/inherit_graph_9.png
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/inherits.html
--rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/jquery.js
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/keymaker_8h.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/matchdecider_8h.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/matchspy_8h.html
@@ -424,6 +424,7 @@ drwxr-xr-x	root/root	usr/share/doc/xapian-core/apidoc/html/
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/menudata.js
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/mset_8h.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/namespaceXapian.html
+-rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/namespaceXapian_1_1C.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/namespaceXapian_1_1Remote.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/namespaceXapian_1_1Unicode.html
 -rw-r--r--	root/root	usr/share/doc/xapian-core/apidoc/html/namespacemembers.html
