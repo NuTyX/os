@@ -7,8 +7,7 @@ contributors="Tnut"
 makedepends=(glib gpgme zlib libidn2 gobject-introspection gtk-doc git vala)
 
 name=gmime3
-version=3.2.15
-release=2
+version=3.2.16
 
 source=(https://github.com/jstedfast/gmime/archive/$version.tar.gz)
 
