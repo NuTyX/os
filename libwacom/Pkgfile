@@ -9,7 +9,7 @@ contributors="Pierre,Tnut"
 makedepends=(meson ninja glib libgudev libevdev)
 
 name=libwacom
-version=2.20.0
+version=2.20.1
 tag=$version
 
 source=($url.git)
