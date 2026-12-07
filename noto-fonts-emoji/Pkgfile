@@ -7,15 +7,17 @@ contributors="Skythrew,Spiky"
 PKGMK_KEEP_SOURCES="no"
 
 name=noto-fonts-emoji
-version=2.051
+version=2026-09-24
 
-source=(https://github.com/googlefonts/noto-emoji/archive/refs/tags/v$version.tar.gz)
+source=(https://github.com/googlefonts/noto-emoji/archive/refs/tags/v$version-unicode18_0.tar.gz)
 
 build() {
-cd noto-emoji-$version
+cd noto-emoji-$version-unicode18_0
 
 mkdir -p $PKG/usr/share/fonts/noto
 
-install -m644 fonts/NotoColorEmoji.ttf $PKG/usr/share/fonts/noto
-install -Dm644 LICENSE $PKG/usr/share/licenses/noto-emoji/LICENSE
+install -m644 2D/fonts/*.ttf $PKG/usr/share/fonts/noto
+install -m644 3D/fonts/*.ttf $PKG/usr/share/fonts/noto
+install -Dm644 2D/fonts/LICENSE $PKG/usr/share/licenses/noto-emoji-2D/LICENSE
+install -Dm644 3D/fonts/LICENSE $PKG/usr/share/licenses/noto-emoji-3D/LICENSE
 }
