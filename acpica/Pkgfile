@@ -6,7 +6,7 @@ packager="spiky <spiky@nutyx.org>"
 makedepends=(flex bison)
 
 name=acpica
-version=20260408
+version=20260930
 
 source=(https://github.com/acpica/acpica/releases/download/$version/acpica-unix-$version.tar.gz)
 
