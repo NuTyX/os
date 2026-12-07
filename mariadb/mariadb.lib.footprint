@@ -39,7 +39,6 @@ drwxr-xr-x	root/root	usr/lib/mysql/plugin/auth_pam_tool_dir/
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_archive.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_blackhole.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_connect.so
--rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_duckdb.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_example.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_federated.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/ha_federatedx.so
@@ -59,6 +58,8 @@ drwxr-xr-x	root/root	usr/lib/mysql/plugin/auth_pam_tool_dir/
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/mysql_clear_password.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/parsec.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/password_reuse_check.so
+-rwxr-xr-x	root/root	usr/lib/mysql/plugin/plugin_name_ascii.so
+-rwxr-xr-x	root/root	usr/lib/mysql/plugin/plugin_name_non_ascii.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/provider_bzip2.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/provider_lz4.so
 -rwxr-xr-x	root/root	usr/lib/mysql/plugin/provider_lzma.so
