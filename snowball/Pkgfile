@@ -7,7 +7,7 @@ packager="spiky <spiky@nutyx.org>"
 contributors="Tnut"
 
 name=snowball
-version=3.2.0
+version=3.2.1
 
 makedepends=(perl)
 
