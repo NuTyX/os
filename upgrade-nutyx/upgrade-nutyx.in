@@ -1,6 +1,6 @@
 #!/bin/sh
 #
-#  Copyright (c) 2021 by NuTyX team (http://nutyx.org)
+#  Copyright (c) 2021 - 2027 by NuTyX team (http://nutyx.org)
 #  This program is free software; you can redistribute it and/or modify
 #  it under the terms of the GNU General Public License as published by
 #  the Free Software Foundation; either version 2 of the License, or
@@ -18,8 +18,6 @@
 #
 #
 
-source /lib/lsb/init-functions
-
 check_conf_exist()
 {
 	[ -f ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_CARDS_CONF} ] && return 0
@@ -30,14 +28,11 @@ generate_conf()
 	mkdir -p ${UPGRADE_HOME}/${UPGRADE_USER}/pkg/depot
 	echo "
 	
-url http://download.nutyx.org
+url https://download.nutyx.org
 
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/gui-extra
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/gui
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/cli-extra
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/cli
-dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/base
-base ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/base" > \
+dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/ncbu
+dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/kde
+dir ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_DEPOT}/apps" > \
 ${UPGRADE_HOME}/${UPGRADE_USER}${UPGRADE_CARDS_CONF}
 	chown -R ${UPGRADE_USER}:${UPGRADE_USER} ${UPGRADE_HOME}/${UPGRADE_USER}
 }
@@ -50,7 +45,7 @@ download_only()
 }
 download_ready()
 {
-	killproc $(which cards-upgrade-notifier)
+	kill $(pidof which cards-upgrade-notifier)
 	echo "UPGRADE_USER=$USER" > ${UPGRADE_READY}
 	$(which cards-upgrade-notifier) ready
 	return 0
