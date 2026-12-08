@@ -9,7 +9,7 @@ contributors="Spiky"
 set=(qt6)
 
 name=qt6-quicktimeline
-version=6.12.0
+version=6.12.1
 release=1
 
 _name=${name/6-/}-everywhere-src
