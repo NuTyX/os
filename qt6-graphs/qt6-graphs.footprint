@@ -2,16 +2,16 @@ drwxr-xr-x	root/root	usr/
 drwxr-xr-x	root/root	usr/lib/
 -rw-r--r--	root/root	usr/lib/libQt6Graphs.prl
 lrwxrwxrwx	root/root	usr/lib/libQt6Graphs.so -> libQt6Graphs.so.6
-lrwxrwxrwx	root/root	usr/lib/libQt6Graphs.so.6 -> libQt6Graphs.so.6.12.0
--rwxr-xr-x	root/root	usr/lib/libQt6Graphs.so.6.12.0
+lrwxrwxrwx	root/root	usr/lib/libQt6Graphs.so.6 -> libQt6Graphs.so.6.12.1
+-rwxr-xr-x	root/root	usr/lib/libQt6Graphs.so.6.12.1
 -rw-r--r--	root/root	usr/lib/libQt6Graphs2DImpl.prl
 lrwxrwxrwx	root/root	usr/lib/libQt6Graphs2DImpl.so -> libQt6Graphs2DImpl.so.6
-lrwxrwxrwx	root/root	usr/lib/libQt6Graphs2DImpl.so.6 -> libQt6Graphs2DImpl.so.6.12.0
--rwxr-xr-x	root/root	usr/lib/libQt6Graphs2DImpl.so.6.12.0
+lrwxrwxrwx	root/root	usr/lib/libQt6Graphs2DImpl.so.6 -> libQt6Graphs2DImpl.so.6.12.1
+-rwxr-xr-x	root/root	usr/lib/libQt6Graphs2DImpl.so.6.12.1
 -rw-r--r--	root/root	usr/lib/libQt6GraphsWidgets.prl
 lrwxrwxrwx	root/root	usr/lib/libQt6GraphsWidgets.so -> libQt6GraphsWidgets.so.6
-lrwxrwxrwx	root/root	usr/lib/libQt6GraphsWidgets.so.6 -> libQt6GraphsWidgets.so.6.12.0
--rwxr-xr-x	root/root	usr/lib/libQt6GraphsWidgets.so.6.12.0
+lrwxrwxrwx	root/root	usr/lib/libQt6GraphsWidgets.so.6 -> libQt6GraphsWidgets.so.6.12.1
+-rwxr-xr-x	root/root	usr/lib/libQt6GraphsWidgets.so.6.12.1
 drwxr-xr-x	root/root	usr/lib/qt6/
 drwxr-xr-x	root/root	usr/lib/qt6/modules/
 -rw-r--r--	root/root	usr/lib/qt6/modules/Graphs.json
@@ -68,6 +68,6 @@ drwxr-xr-x	root/root	usr/lib/qt6/qml/QtGraphs2D/impl/
 -rwxr-xr-x	root/root	usr/lib/qt6/qml/QtGraphs2D/impl/libqtgraphs2dimplplugin.so
 -rw-r--r--	root/root	usr/lib/qt6/qml/QtGraphs2D/impl/qmldir
 drwxr-xr-x	root/root	usr/lib/qt6/sbom/
--rw-r--r--	root/root	usr/lib/qt6/sbom/qtgraphs-6.12.0.spdx
+-rw-r--r--	root/root	usr/lib/qt6/sbom/qtgraphs-6.12.1.spdx
 drwxr-xr-x	root/root	usr/usr/
 drwxr-xr-x	root/root	usr/usr/bin/
