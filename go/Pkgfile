@@ -7,7 +7,7 @@ contributors="MattHoush,Tnut"
 packager="spiky <spiky@nutyx.org>"
 
 name=go
-version=1.27.4
+version=1.27.5
 
 source=(https://golang.org/dl/go${version}.src.tar.gz \
     https://golang.org/dl/go${version}.linux-amd64.tar.gz)
