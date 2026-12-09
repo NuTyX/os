@@ -13,12 +13,12 @@ contributors="Pierre,Jayce,Tnut"
 # 3/ build dbus with systemd with following makedepends
 # makedepends=(python meson systemd expat)
 
-makedepends=(python meson systemd expat)
+makedepends=(python meson expat systemd)
 
 set=(core)
 
 name=dbus
-version=1.16.4
+version=1.16.6
 
 PKGMK_GROUPS=(doc devel)
 PKGMK_MESON_OPTIONS="--wrap-mode=nofallback"
