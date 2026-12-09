@@ -8,7 +8,7 @@ makedepends=(meson systemd expat xorg-libx11)
 
 name=dbus-launch
 _name=dbus
-version=1.16.4
+version=1.16.6
 
 source=(https://dbus.freedesktop.org/releases/dbus/${_name}-$version.tar.xz)
 
