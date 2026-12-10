@@ -1,13 +1,14 @@
 description='Imath is a C++ and python library of 2D and 3D vector, matrix, and math operations for computer graphics. '
 url='https://openexr.com/en/latest/'
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(cmake boost python-numpy)
 
 name=imath
 version=3.2.3
+release=2
 
 source=(https://github.com/AcademySoftwareFoundation/Imath/releases/download/v${version}/Imath-$version.tar.gz)
 
