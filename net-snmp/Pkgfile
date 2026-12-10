@@ -11,17 +11,23 @@ run=(python perl)
 
 name=net-snmp
 version=5.9.5.2
-release=2
+release=3
 
-source=(http://downloads.sourceforge.net/$name/$name-$version.tar.gz)
+source=($name-$version-under-linking.patch
+        http://downloads.sourceforge.net/$name/$name-$version.tar.gz)
 
+prepare() {
+
+  cd $name-$version
+  patch -Np1 -i ../$name-$version-under-linking.patch
+
+  autoreconf -i
+}
 build() {
 
 unset MAKEFLAGS
 
 cd $name-$version
-
-autoreconf -i
 
 ./configure --prefix=/usr \
     --sysconfdir=/etc --sbindir=/usr/bin \
