@@ -10,7 +10,7 @@ makedepends=(sed grep pcre2 apr-util sqlite expat libxcrypt)
 run=(shadow)
 
 name=apache
-version=2.4.71
+version=2.4.72
 
 scriptsversion=20260315
 
