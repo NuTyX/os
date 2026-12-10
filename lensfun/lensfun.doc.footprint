@@ -7,6 +7,7 @@ drwxr-xr-x	root/root	usr/share/doc/lensfun/
 -rw-r--r--	root/root	usr/share/doc/lensfun/cc-by-ca.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/classes.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/clipboard.js
+-rw-r--r--	root/root	usr/share/doc/lensfun/codefolding.js
 -rw-r--r--	root/root	usr/share/doc/lensfun/corrections.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/credits.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/database.html
@@ -17,7 +18,6 @@ drwxr-xr-x	root/root	usr/share/doc/lensfun/
 -rw-r--r--	root/root	usr/share/doc/lensfun/doxygen.css
 -rw-r--r--	root/root	usr/share/doc/lensfun/doxygen.svg
 -rw-r--r--	root/root	usr/share/doc/lensfun/doxygen_crawl.html
--rw-r--r--	root/root	usr/share/doc/lensfun/dynsections.js
 -rw-r--r--	root/root	usr/share/doc/lensfun/el_camera.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/el_lens.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/el_mount.html
@@ -43,7 +43,6 @@ drwxr-xr-x	root/root	usr/share/doc/lensfun/
 -rw-r--r--	root/root	usr/share/doc/lensfun/group__Lens.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/group__Mount.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/index.html
--rw-r--r--	root/root	usr/share/doc/lensfun/jquery.js
 -rw-r--r--	root/root	usr/share/doc/lensfun/lensfun-add-adapter.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/lensfun-update-data.html
 -rw-r--r--	root/root	usr/share/doc/lensfun/lensfun_8h.html
