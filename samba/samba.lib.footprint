@@ -23,9 +23,9 @@ lrwxrwxrwx	root/root	usr/lib/libndr-nbt.so.0 -> libndr-nbt.so.0.0.1
 lrwxrwxrwx	root/root	usr/lib/libndr-standard.so -> libndr-standard.so.0.0.1
 lrwxrwxrwx	root/root	usr/lib/libndr-standard.so.0 -> libndr-standard.so.0.0.1
 -rwxr-xr-x	root/root	usr/lib/libndr-standard.so.0.0.1
-lrwxrwxrwx	root/root	usr/lib/libndr.so -> libndr.so.6.1.0
-lrwxrwxrwx	root/root	usr/lib/libndr.so.6 -> libndr.so.6.1.0
--rwxr-xr-x	root/root	usr/lib/libndr.so.6.1.0
+lrwxrwxrwx	root/root	usr/lib/libndr.so -> libndr.so.6.2.0
+lrwxrwxrwx	root/root	usr/lib/libndr.so.6 -> libndr.so.6.2.0
+-rwxr-xr-x	root/root	usr/lib/libndr.so.6.2.0
 lrwxrwxrwx	root/root	usr/lib/libnetapi.so -> libnetapi.so.1.0.0
 lrwxrwxrwx	root/root	usr/lib/libnetapi.so.1 -> libnetapi.so.1.0.0
 -rwxr-xr-x	root/root	usr/lib/libnetapi.so.1.0.0
@@ -137,7 +137,6 @@ lrwxrwxrwx	root/root	usr/lib/libwbclient.so.0 -> libwbclient.so.0.16
 -rwxr-xr-x	root/root	usr/lib/samba/libprinter-driver-private-samba.so
 -rwxr-xr-x	root/root	usr/lib/samba/libprinting-migrate-private-samba.so
 -rwxr-xr-x	root/root	usr/lib/samba/libpyldb-util.cpython-315-x86-64-linux-gnu-private-samba.so
--rwxr-xr-x	root/root	usr/lib/samba/libpytalloc-util.cpython-315-x86-64-linux-gnu-private-samba.so
 -rwxr-xr-x	root/root	usr/lib/samba/libquic-private-samba.so
 -rwxr-xr-x	root/root	usr/lib/samba/libregistry-private-samba.so
 -rwxr-xr-x	root/root	usr/lib/samba/libreplace-private-samba.so

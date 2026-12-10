@@ -408,6 +408,7 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/check_output.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/claims.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/downgradedatabase.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/durable_file_id.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/gmsa.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/http_chunk.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/blackbox/http_content.py
@@ -561,6 +562,7 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/samba/tests/krb5/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/ldap_whoami.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/libsmb-basic.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/libsmb.py
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/libsmb_lock.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/loadparm.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/logfiles.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/tests/lsa_string.py
@@ -710,7 +712,6 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/samba/tests/varlink/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/samba/xattr.py
 -rwxr-xr-x	root/root	usr/lib/python3.15/site-packages/samba/xattr_native.cpython-315-x86_64-linux-gnu.so
 -rwxr-xr-x	root/root	usr/lib/python3.15/site-packages/samba/xattr_tdb.cpython-315-x86_64-linux-gnu.so
--rwxr-xr-x	root/root	usr/lib/python3.15/site-packages/talloc.cpython-315-x86_64-linux-gnu.so
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/tevent.py
 drwxr-xr-x	root/root	usr/lib/samba/
 drwxr-xr-x	root/root	usr/lib/samba/idmap/
