@@ -50,5 +50,9 @@ drwxr-xr-x	root/root	usr/share/doc/libcaca-dev/html/
 -rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/libcaca-tutorial.html
 -rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__conio__text__info.html
 -rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__event.html
+-rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__event_1_1_0fstruct_0e_8data_8key.html
+-rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__event_1_1_0fstruct_0e_8data_8mouse.html
+-rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__event_1_1_0fstruct_0e_8data_8resize.html
 -rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/structcaca__option.html
 -rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/topics.html
+-rw-r--r--	root/root	usr/share/doc/libcaca-dev/html/unioncaca__event_1_1_0funion_0e_8data.html
