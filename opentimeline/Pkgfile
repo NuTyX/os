@@ -1,14 +1,15 @@
 description='The OpenTimelineIO package contains an interchange format and API for editorial cut information.'
 url='http://opentimeline.io/'
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(cmake git imath python-build python-packaging python-installer python-setuptools python-wheel)
 run=(python)
 
 name=opentimeline
 version=0.18.1
+release=2
 
 source=(https://github.com/AcademySoftwareFoundation/OpenTimelineIO/archive/v${version}/OpenTimelineIO-$version.tar.gz)
 
