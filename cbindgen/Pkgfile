@@ -12,6 +12,7 @@ name=cbindgen
 version=0.29.4
 release=5
 
+PKGMK_KEEP_SOURCES="no"
 source=(https://github.com/mozilla/cbindgen/archive/refs/tags/v${version}.tar.gz)
 
 build() {
