@@ -3,7 +3,7 @@ url='https://www.freedesktop.org/software/PackageKit/'
 
 name=packagekit
 version=v1.3.5
-release=6
+release=7
 
 packager="tnut <tnut@nutyx.org>"
 contributors=""
