@@ -3,7 +3,6 @@ drwxr-xr-x	root/root	usr/share/man/de/
 drwxr-xr-x	root/root	usr/share/man/de/man1/
 -rw-r--r--	root/root	usr/share/man/de/man1/free.1.gz
 -rw-r--r--	root/root	usr/share/man/de/man1/pgrep.1.gz
--rw-r--r--	root/root	usr/share/man/de/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/de/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/de/man1/ps.1.gz
 -rw-r--r--	root/root	usr/share/man/de/man1/pwdx.1.gz
@@ -61,7 +60,6 @@ drwxr-xr-x	root/root	usr/share/man/man8/
 drwxr-xr-x	root/root	usr/share/man/pl/
 drwxr-xr-x	root/root	usr/share/man/pl/man1/
 -rw-r--r--	root/root	usr/share/man/pl/man1/free.1.gz
--rw-r--r--	root/root	usr/share/man/pl/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/pl/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/pl/man1/pwdx.1.gz
 -rw-r--r--	root/root	usr/share/man/pl/man1/slabtop.1.gz
@@ -84,7 +82,6 @@ drwxr-xr-x	root/root	usr/share/man/ro/
 drwxr-xr-x	root/root	usr/share/man/ro/man1/
 -rw-r--r--	root/root	usr/share/man/ro/man1/free.1.gz
 -rw-r--r--	root/root	usr/share/man/ro/man1/pgrep.1.gz
--rw-r--r--	root/root	usr/share/man/ro/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/ro/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/ro/man1/ps.1.gz
 -rw-r--r--	root/root	usr/share/man/ro/man1/pwdx.1.gz
@@ -107,7 +104,6 @@ drwxr-xr-x	root/root	usr/share/man/sv/
 drwxr-xr-x	root/root	usr/share/man/sv/man1/
 -rw-r--r--	root/root	usr/share/man/sv/man1/free.1.gz
 -rw-r--r--	root/root	usr/share/man/sv/man1/pgrep.1.gz
--rw-r--r--	root/root	usr/share/man/sv/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/sv/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/sv/man1/ps.1.gz
 -rw-r--r--	root/root	usr/share/man/sv/man1/pwdx.1.gz
@@ -130,7 +126,6 @@ drwxr-xr-x	root/root	usr/share/man/uk/
 drwxr-xr-x	root/root	usr/share/man/uk/man1/
 -rw-r--r--	root/root	usr/share/man/uk/man1/free.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/pgrep.1.gz
--rw-r--r--	root/root	usr/share/man/uk/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/ps.1.gz
 -rw-r--r--	root/root	usr/share/man/uk/man1/pwdx.1.gz
@@ -153,7 +148,6 @@ drwxr-xr-x	root/root	usr/share/man/zh_CN/
 drwxr-xr-x	root/root	usr/share/man/zh_CN/man1/
 -rw-r--r--	root/root	usr/share/man/zh_CN/man1/free.1.gz
 -rw-r--r--	root/root	usr/share/man/zh_CN/man1/pgrep.1.gz
--rw-r--r--	root/root	usr/share/man/zh_CN/man1/pidof.1.gz
 -rw-r--r--	root/root	usr/share/man/zh_CN/man1/pmap.1.gz
 -rw-r--r--	root/root	usr/share/man/zh_CN/man1/ps.1.gz
 -rw-r--r--	root/root	usr/share/man/zh_CN/man1/pwdx.1.gz
