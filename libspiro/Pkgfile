@@ -3,11 +3,11 @@ url='https://github.com/fontforge/libspiro'
 
 license="GPL-3.0-or-later"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 name=libspiro
-version=20240903
+version=20261208
 
 makedepends=(autoconf automake m4 libtool)
 
