@@ -1,0 +1,6 @@
+sed -e "/# For/d" -e "s/collection base/collection apps/" \
+    -e "s/collection cli$/collection kde/" \
+    -e "s/collection gui$/collection gnome/" \
+    -e "s/collection cli-extra/collection kernels/" \
+    -e "s/collection gui-extra/collection ncbu/" \
+    -e "/# Chroot/d" -i /etc/cards.conf

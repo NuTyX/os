@@ -9,7 +9,8 @@ makedepends=(zstd util-linux git)
 set=(chroot)
 
 name=nutyx
-version=1e19f5c
+version=2027.01-rc1
+tag=1e19f5c
 # nutyx patch version
 # [ "$release" != "1" ] && patchname="$name-$version-consolidate-$release.patch"
 
