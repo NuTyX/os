@@ -1,14 +1,13 @@
 description='The GL Vendor-Neutral Dispatch library'
 url='https://github.com/NVIDIA/libglvnd'
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Llamatron,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Llamatron,Tnut"
 
 makedepends=(xorg-libxext xorg-libx11 xorgproto python meson)
 
 name=libglvnd
-version=1.7.0
-release=2
+version=1.7.1
 
 source=(https://gitlab.freedesktop.org/glvnd/$name/-/archive/v$version/$name-v$version.tar.gz)
 
