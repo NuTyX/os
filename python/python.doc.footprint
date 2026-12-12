@@ -28,8 +28,8 @@ drwxr-xr-x	root/root	usr/share/doc/python/html/_images/
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-gecko-opcodes.png
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-heatmap-with-opcodes.png
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-heatmap.png
--rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-live-mode-1.gif
--rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-live-mode-2.gif
+-rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-live-mode-1.svg
+-rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-live-mode-2.svg
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-logo.png
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tachyon-pstats.png
 -rw-r--r--	root/root	usr/share/doc/python/html/_images/tk_msg.png
@@ -39,6 +39,7 @@ drwxr-xr-x	root/root	usr/share/doc/python/html/_images/
 -rw-r--r--	root/root	usr/share/doc/python/html/_rediraffe_redirected.json
 drwxr-xr-x	root/root	usr/share/doc/python/html/_sources/
 drwxr-xr-x	root/root	usr/share/doc/python/html/_static/
+-rw-r--r--	root/root	usr/share/doc/python/html/_static/base-stemmer.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/basic.css
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/changelog_search.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/classic.css
@@ -46,6 +47,7 @@ drwxr-xr-x	root/root	usr/share/doc/python/html/_static/
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/default.css
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/doctools.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/documentation_options.js
+-rw-r--r--	root/root	usr/share/doc/python/html/_static/english-stemmer.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/file.png
 drwxr-xr-x	root/root	usr/share/doc/python/html/_static/fonts/
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/fonts/Vazirmatn-NL-VF.woff2
@@ -66,6 +68,7 @@ drwxr-xr-x	root/root	usr/share/doc/python/html/_static/fonts/
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/pygments_dark.css
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/rtd_switcher.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/search-focus.js
+-rw-r--r--	root/root	usr/share/doc/python/html/_static/search_scorer.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/searchtools.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/sidebar.js
 -rw-r--r--	root/root	usr/share/doc/python/html/_static/sphinx_highlight.js
