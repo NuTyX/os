@@ -3,15 +3,15 @@ url="https://owncloud.org/"
 
 license="Apache"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre, Rems"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Rems,Tnut"
 
 makedepends=(cmake qt6-base)
 
 name=libre-graph-api
-version=1.0.4
+version=1.0.8
 
-source=(https://github.com/owncloud/$name-cpp-qt-client/archive/v$version/$name-$version.tar.gz)
+source=(https://github.com/opencloud-eu/libre-graph-api-cpp-qt-client/archive/refs/tags/v$version.tar.gz)
 
 build() {
 
