@@ -91,7 +91,6 @@ drwxr-xr-x	root/root	usr/include/poppler/fofi/
 -rw-r--r--	root/root	usr/include/poppler/fofi/FoFiType1C.h
 drwxr-xr-x	root/root	usr/include/poppler/goo/
 -rw-r--r--	root/root	usr/include/poppler/goo/GooCheckedOps.h
--rw-r--r--	root/root	usr/include/poppler/goo/GooLikely.h
 -rw-r--r--	root/root	usr/include/poppler/goo/GooString.h
 -rw-r--r--	root/root	usr/include/poppler/goo/GooTimer.h
 -rw-r--r--	root/root	usr/include/poppler/goo/ImgWriter.h
