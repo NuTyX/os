@@ -1,8 +1,8 @@
 description="The collected knowledge about printers, drivers, and driver options in XML files"
 url="http://www.linuxprinting.org/foomatic.html"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut,Fabienwang"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Fabienwang,Spiky"
 
 makedepends=(libxml2)
 
