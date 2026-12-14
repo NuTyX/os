@@ -32,6 +32,6 @@ package() {
 
  ln -sv ../../bin/busybox $PKG/usr/bin/which
  # Only on testing branch
- sed -i "s@RELEASE_TYPE=@RELEASE_TYPE=testing@" \
-   $PKG/usr/lib/os-release
+ # sed -i "s@RELEASE_TYPE=@RELEASE_TYPE=testing@" \
+ #  $PKG/usr/lib/os-release
 }
