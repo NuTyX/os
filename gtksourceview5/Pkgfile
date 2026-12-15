@@ -3,13 +3,13 @@ url="https://gitlab.gnome.org/GNOME/gtksourceview"
 
 license="LGPL2.1"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 makedepends=(meson gobject-introspection vala gtk-doc pcre2 gtk4)
 
 name=gtksourceview5
-version=5.22.0
+version=5.22.1
 
 source=(https://gitlab.gnome.org/GNOME/gtksourceview/-/archive/$version/gtksourceview-$version.tar.gz)
 
