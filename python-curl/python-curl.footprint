@@ -6,16 +6,16 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/curl/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/curl/__init__.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/curl/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/curl/__pycache__/__init__.cpython-315.pyc
-drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/INSTALLER
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/METADATA
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/RECORD
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/REQUESTED (EMPTY)
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/WHEEL
-drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/licenses/
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/licenses/COPYING-LGPL
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/licenses/COPYING-MIT
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.0.dist-info/top_level.txt
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/INSTALLER
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/METADATA
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/RECORD
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/REQUESTED (EMPTY)
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/WHEEL
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/licenses/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/licenses/COPYING-LGPL
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/licenses/COPYING-MIT
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl-7.49.1.dist-info/top_level.txt
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/pycurl/__init__.py
 drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pycurl/__pycache__/
