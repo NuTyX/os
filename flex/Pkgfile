@@ -10,7 +10,7 @@ contributors="Pierre,Tnut"
 makedepends=(m4)
 
 name=flex
-version=2.7.15
+version=2.7.20
 
 set=(devel core)
 
