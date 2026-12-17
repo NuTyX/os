@@ -7,7 +7,7 @@ contributors="Tnut@Nutyx.Org>"
 makedepends=(git cmake glslang spirv-tools spirv-headers)
 
 name=shaderc
-version=2026.4
+version=2026.5
 tag=v$version
 
 source=(https://github.com/google/shaderc.git)
