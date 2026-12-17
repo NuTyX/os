@@ -1,16 +1,15 @@
 description="X11 PCI access library"
 url="https://gitlab.freedesktop.org/xorg/lib/libpciaccess"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Greg,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Greg,Tnut"
  
 name=xorg-libpciaccess
 _name=libpciaccess
 
 alias=(libpciaccess)
 makedepends=(python meson)
-version=0.19
-release=1
+version=0.19.1
 
 source=(https://xorg.freedesktop.org/releases/individual/lib/${_name}-$version.tar.xz)
 
