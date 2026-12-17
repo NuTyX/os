@@ -7,7 +7,7 @@ contributors="Pierre,Tnut"
 makedepends=(cmake ninja abseil-cpp python)
 
 name=protobuf
-version=36.2
+version=37.0
 
 PKGMK_KEEP_SOURCES=no
 
