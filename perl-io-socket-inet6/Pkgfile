@@ -1,15 +1,15 @@
 description="Object interface for AF_INET|AF_INET6 domain sockets"
 url="https://metacpan.org/pod/IO::Socket::INET6"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 makedepends=(perl-socket6)
 run=(perl)
 
 name=perl-io-socket-inet6
 version=2.73
-release=2
+release=3
 
 source=(http://search.cpan.org/CPAN/authors/id/S/SH/SHLOMIF/IO-Socket-INET6-$version.tar.gz)
 
