@@ -1,13 +1,14 @@
 description="Guess the media type of a file or a URL"
 url="https://metacpan.org/pod/LWP::MediaTypes"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 run=(perl)
 
 name=perl-lwp-mediatypes
 version=6.05
+release=2
 
 source=(http://search.cpan.org/CPAN/authors/id/O/OA/OALDERS/LWP-MediaTypes-$version.tar.gz)
 
