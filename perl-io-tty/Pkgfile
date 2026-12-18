@@ -1,12 +1,13 @@
 description="Provide an interface to TTYs and PTYs"
 url="https://metacpan.org/pod/IO::Tty"
 
-packager="spiky <spiky@nutyx.org>"
-
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 run=(perl)
 
 name=perl-io-tty
 version=1.27
+release=2
 
 source=(http://search.cpan.org/CPAN/authors/id/T/TO/TODDR/IO-Tty-$version.tar.gz)
 
