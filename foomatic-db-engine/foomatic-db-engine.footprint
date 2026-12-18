@@ -27,16 +27,16 @@ drwxr-xr-x	root/root	usr/lib/cups/
 drwxr-xr-x	root/root	usr/lib/cups/driver/
 lrwxrwxrwx	root/root	usr/lib/cups/driver/foomatic -> /usr/bin/foomatic-ppdfile
 drwxr-xr-x	root/root	usr/lib/perl5/
-drwxr-xr-x	root/root	usr/lib/perl5/5.42/
-drwxr-xr-x	root/root	usr/lib/perl5/5.42/site_perl/
-drwxr-xr-x	root/root	usr/lib/perl5/5.42/site_perl/Foomatic/
--r--r--r--	root/root	usr/lib/perl5/5.42/site_perl/Foomatic/DB.pm
--r--r--r--	root/root	usr/lib/perl5/5.42/site_perl/Foomatic/Defaults.pm
--r--r--r--	root/root	usr/lib/perl5/5.42/site_perl/Foomatic/PPD.pm
--r--r--r--	root/root	usr/lib/perl5/5.42/site_perl/Foomatic/UIElem.pm
-drwxr-xr-x	root/root	usr/lib/perl5/5.42/site_perl/auto/
-drwxr-xr-x	root/root	usr/lib/perl5/5.42/site_perl/auto/Foomatic/
--rw-r--r--	root/root	usr/lib/perl5/5.42/site_perl/auto/Foomatic/.packlist
+drwxr-xr-x	root/root	usr/lib/perl5/5.44/
+drwxr-xr-x	root/root	usr/lib/perl5/5.44/site_perl/
+drwxr-xr-x	root/root	usr/lib/perl5/5.44/site_perl/Foomatic/
+-r--r--r--	root/root	usr/lib/perl5/5.44/site_perl/Foomatic/DB.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/site_perl/Foomatic/Defaults.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/site_perl/Foomatic/PPD.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/site_perl/Foomatic/UIElem.pm
+drwxr-xr-x	root/root	usr/lib/perl5/5.44/site_perl/auto/
+drwxr-xr-x	root/root	usr/lib/perl5/5.44/site_perl/auto/Foomatic/
+-rw-r--r--	root/root	usr/lib/perl5/5.44/site_perl/auto/Foomatic/.packlist
 drwxr-xr-x	root/root	usr/share/
 drwxr-xr-x	root/root	usr/share/foomatic/
 drwxr-xr-x	root/root	usr/share/foomatic/templates/
