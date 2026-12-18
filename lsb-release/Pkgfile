@@ -9,7 +9,7 @@ set=(core)
 
 name=lsb-release
 version=12.1
-release=1
+release=2
 tag=35516080b3
 
 alias=(lsb_release, lsb-release-minimal)
