@@ -1,14 +1,15 @@
 description='Nearly transparent SSL encapsulation for IO::Socket::INET'
-url='http://search.cpan.org/dist/IO-Socket-SSL/'
+url='https://search.cpan.org/dist/IO-Socket-SSL/'
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Tnut"
+packager="tnut <tnur@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(perl perl-net-ssleay perl-uri)
 run=(perl)
 
 name=perl-io-socket-ssl
 version=2.099
+release=2
 
 source=(https://www.cpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-${version}.tar.gz)
 
