@@ -1,14 +1,16 @@
 description="IPC::Run - system() and background procs w/ piping, redirs, ptys"
 url="https://metacpan.org/pod/IPC::Run"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Alienus,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Alienus,Spiky"
 
 makedepends=(perl-io-tty)
 run=(perl)
 
 name=perl-ipc-run
 version=20260402.0
+release=2
+
 source=(https://www.cpan.org/authors/id/T/TO/TODDR/IPC-Run-$version.tar.gz)
 
 build() {
