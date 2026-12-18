@@ -1,13 +1,12 @@
 description="Hierarchical, reference counted memory pool system with destructors."
 url="https://talloc.samba.org"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(python docbook-xsl libxslt)
 
 name=talloc
-version=2.5.0
-release=2
+version=2.6.0
 
 source=(https://www.samba.org/ftp/$name/$name-$version.tar.gz)
