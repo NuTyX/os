@@ -1,14 +1,14 @@
 description="Capture STDOUT and STDERR from Perl, XS or external programs"
 url="https://metacpan.org/release/Capture-Tiny"
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(perl)
 
 name=perl-capture-tiny
 version=0.50
-release=2
+release=3
 
 source=(https://cpan.metacpan.org/authors/id/D/DA/DAGOLDEN/Capture-Tiny-$version.tar.gz)
 
