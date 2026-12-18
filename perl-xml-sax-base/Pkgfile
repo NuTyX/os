@@ -1,13 +1,13 @@
 description="Base class SAX Drivers and Filters"
 url="https://metacpan.org/pod/XML::SAX::Base"
 
-packager="spiky <spiky@nutyx.org>"
-
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 run=(perl)
 
 name=perl-xml-sax-base
 version=1.09
-release=5
+release=6
 
 source=(
 http://www.cpan.org/authors/id/G/GR/GRANTM/XML-SAX-Base-$version.tar.gz)
