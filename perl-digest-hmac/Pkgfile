@@ -1,14 +1,14 @@
 description="Keyed-Hashing for Message Authentication"
 url="https://metacpan.org/pod/Digest::HMAC"
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,SPiky"
 
 makedepends=(perl perl-digest-sha1)
 run=(perl)
 
 name=perl-digest-hmac
 version=1.05
-release=2
+release=3
 
 source=(https://cpan.metacpan.org/authors/id/A/AR/ARODLAND/Digest-HMAC-$version.tar.gz)
 

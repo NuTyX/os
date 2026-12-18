@@ -3,13 +3,15 @@ url="https://search.cpan.org/dist/XML-LibXML"
 
 license="GPL"
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=( perl-xml-sax perl-xml-namespacesupport perl-alien-build)
 run=(perl-alien-libxml2 perl-xml-sax perl-xml-namespacesupport)
+
 name=perl-xml-libxml
 version=2.0213
+release=2
 
 source=(https://www.cpan.org/authors/id/T/TO/TODDR/XML-LibXML-$version.tar.gz)
 

@@ -1,8 +1,8 @@
 description='Perl extension for using OpenSSL'
 url='https://search.cpan.org/dist/Net-SSLeay/'
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(openssl perl)
 run=(perl)
@@ -10,8 +10,7 @@ run=(perl)
 name=perl-net-ssleay
 _cpanname=Net-SSLeay
 version=1.96
-release=2
-
+release=3
 
 source=(https://cpan.metacpan.org/authors/id/C/CH/CHRISN/${_cpanname}-${version}.tar.gz
         Net-SSLeay-1.96-openssl4_fixes-2.patch)

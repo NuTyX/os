@@ -1,14 +1,14 @@
 description="a perl 5 module for sorting of revision-like numbers"
 url="https://search.cpan.org/dist/Sort-Versions"
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(perl)
 
 name=perl-sort-versions
 version=1.62
-release=3
+release=4
 
 source=(https://cpan.metacpan.org/authors/id/N/NE/NEILB/Sort-Versions-1.62.tar.gz)
 

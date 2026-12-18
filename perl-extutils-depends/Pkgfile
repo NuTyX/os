@@ -1,13 +1,13 @@
 description="perl module"
 url="https://metacpan.org/pod/ExtUtils::Depends"
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 run=(perl)
 
 name=perl-extutils-depends
 version=0.8002
-release=2
+release=3
 
 source=(https://www.cpan.org/authors/id/E/ET/ETJ/ExtUtils-Depends-$version.tar.gz)
 

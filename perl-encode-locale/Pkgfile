@@ -1,13 +1,13 @@
 description="Determine the locale encoding"
 url="https://metacpan.org/pod/Encode::Locale"
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 run=(perl)
 
 name=perl-encode-locale
 version=1.05
-release=3
+release=4
 
 source=(http://search.cpan.org/CPAN/authors/id/G/GA/GAAS/Encode-Locale-$version.tar.gz)
 

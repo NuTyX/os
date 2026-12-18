@@ -3,8 +3,8 @@ url="https://xorg.freedesktop.org"
 
 license="MIT"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(meson xorgproto xorg-xtrans xorg-libxkbfile dbus xorg-font-util
              wayland wayland-protocols mesa xorg-libdrm systemd nettle xorg-pixman
@@ -12,11 +12,11 @@ makedepends=(meson xorgproto xorg-xtrans xorg-libxkbfile dbus xorg-font-util
 run=()
 
 name=xorg-xwayland
-version=24.1.15
+version=26.1.0
 
 source=(https://xorg.freedesktop.org/archive/individual/xserver/xwayland-$version.tar.xz)
 PKGMK_MESON_OPTIONS="-Dipv6=true -Dxvfb=false -Dxdmcp=false -Dxcsecurity=true -Ddri3=true \
--Dglamor=true -Dxkb_dir=/usr/share/X11/xkb -Dxkb_output_dir=/var/lib/xkb"
+-Dglamor=true -Dxkb_output_dir=/var/lib/xkb"
 
 prepare() {
  sed -i '/install_man/,$d' \

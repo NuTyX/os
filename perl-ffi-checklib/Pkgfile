@@ -1,14 +1,14 @@
 description="Check that a library is available for FFI"
 url="https://metacpan.org/release/FFI-CheckLib"
 
-packager="spiky <spiky@nutyx.org>"
-contributors=""
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(perl)
 
 name=perl-ffi-checklib
 version=0.31
-release=3
+release=4
 
 source=(https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/FFI-CheckLib-$version.tar.gz)
 

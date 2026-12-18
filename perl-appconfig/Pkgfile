@@ -1,13 +1,13 @@
 description="AppConfig module - Read configuration files and parse command line arguments"
 url="https://metacpan.org/pod/AppConfig"
-packager="spiky <spiky@nutyx.org>"
-contributors="Rems,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Rems,Spiky"
 
 run=(perl)
 
 name=perl-appconfig
 version=1.71
-release=3
+release=4
 
 source=(https://www.cpan.org/authors/id/N/NE/NEILB/AppConfig-$version.tar.gz)
 

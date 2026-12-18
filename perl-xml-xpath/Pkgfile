@@ -1,11 +1,12 @@
 description="A set of modules for parsing and evaluating XPath statements"
 url="https://metacpan.org/release/XML-XPath"
 
-packager="spiky <spiky@nutyx.org>"
-contributor="rems"
+packager="tnut <tnut@nutyx.org>"
+contributor="rems,Spiky"
 
 name=perl-xml-xpath
 version=1.49
+release=2
 
 makedepends=(perl-path-tiny perl-xml-parser)
 
