@@ -1,13 +1,14 @@
 description="A distributed, collaborative, spam detection and filtering network"
-url="http://search.cpan.org/"
+url="https://search.cpan.org/"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Pierre,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Pierre,Spiky"
 
 makedepends=(perl perl-net-dns perl-digest-sha1 perl-uri perl-digest-nilsimsa)
 
 name=razor
 version=2.88
+release=2
 
 unset MAKEFLAGS
 source=(http://cpan.metacpan.org/authors/id/T/TO/TODDR/Razor2-Client-Agent-$version.tar.gz)
