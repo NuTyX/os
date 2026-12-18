@@ -1,13 +1,14 @@
 description="Generates and rewritten exif info in the raw files"
 url="https://metacpan.org/pod/Image::ExifTool"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Piernov,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Piernov,Spiky"
 
 run=(perl)
 
 name=perl-image-exiftool
 version=13.55
+release=2
 
 source=(https://github.com/exiftool/exiftool/archive/refs/tags/$version.tar.gz)
 
