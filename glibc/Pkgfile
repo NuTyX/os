@@ -3,12 +3,13 @@ url="https://www.gnu.org/software/libc/"
 
 packager="spiky <spiky@nutyx.org>"
 contributors="Tnut"
-kernelversion=6.1
+kernelversion=6.6
 
 makedepends=(python gawk bison grep)
 
 name=glibc
 version=2.44
+release=2
 
 set=(chroot)
 
@@ -17,7 +18,7 @@ source=(
         https://www.kernel.org/pub/linux/kernel/v${kernelversion:0:1}.x/linux-$kernelversion.tar.xz
         fhs-1.patch upstream_fixes-1.patch
         https://ftp.gnu.org/gnu/$name/$name-$version.tar.xz glibc.locales.supported
-        glibc-2.44-upstream_fix-1.patch)
+        glibc-2.44-upstream_fixes-5.patch)
 
 
 build() {
@@ -34,7 +35,7 @@ cp -rv usr/include/* $PKG/usr/include
 cd ../glibc-$version
 
 patch -Np1 -i ../fhs-1.patch
-patch -Np1 -i ../glibc-2.44-upstream_fix-1.patch
+patch -Np1 -i ../glibc-2.44-upstream_fixes-5.patch
 
 
 mkdir $PKG/lib64
@@ -49,9 +50,9 @@ echo "rootsbindir=/usr/bin" > configparms
 echo "sbindir=/usr/bin" >> configparms
 
 ../configure --prefix=/usr                                    \
---with-bugurl=https://github.com/NuTyX/x86_64/issues \
+--with-bugurl=https://github.com/NuTyX/os/issues \
 --disable-werror                \
---enable-kernel=5.4             \
+--enable-kernel=5.10            \
 --with-headers=/usr/include     \
 --enable-stack-protector=strong \
 --disable-nscd                  \
@@ -75,7 +76,15 @@ mkdir -pv $PKG/usr/lib/locale
 cp $SRC/glibc.locales.supported \
 ../localedata/SUPPORTED
 
+
+make -C $SRC/glibc-$version/localedata objdir=$SRC/glibc-$version/build \
+DESTDIR=$SRC/locales install-locale-files
+
 make install_root=$PKG localedata/install-locales
+
+cp -r $SRC/locales/usr/lib/locale/C.utf8 \
+-t $PKG/usr/lib/locale
+
 
 cat > $PKG/etc/nsswitch.conf << "EOF"
 # Begin /etc/nsswitch.conf
