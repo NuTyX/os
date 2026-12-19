@@ -10,6 +10,8 @@ set=(chroot)
 
 name=nutyx
 version=27.01.0-rc3
+release=2
+tag=59ed5bc
 
 # nutyx patch version
 # [ "$release" != "1" ] && patchname="$name-$version-consolidate-$release.patch"
