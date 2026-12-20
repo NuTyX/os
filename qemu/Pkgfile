@@ -1,11 +1,11 @@
 description="Processor emulator using dynamic translation to achieve good emulation speed"
 url="https://www.qemu.org"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Rems,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Rems,Spiky"
 
 name=qemu
-version=11.1.4
+version=11.2.0
 
 makedepends=(dtc gtk3 sdl libseccomp libcap-ng xorg-pixman
              python mesa vte virglrenderer lzo nettle
@@ -15,14 +15,8 @@ makedepends=(dtc gtk3 sdl libseccomp libcap-ng xorg-pixman
 run=(desktop-file-utils ovmf)
 
 source=(qemu-ga.conf 99-qemu-guest-agent.rules qemu-sysusers.conf
-        configvm startvm https://download.qemu.org/qemu-$version.tar.xz)
+        https://download.qemu.org/qemu-$version.tar.xz)
 
-prepare() {
-for i in configvm startvm
-do
- install -D -m755 $i $PKG/usr/bin/$i
-done
-}
 build() {
 
 cd qemu-$version
