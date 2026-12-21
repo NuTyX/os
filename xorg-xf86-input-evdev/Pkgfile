@@ -1,8 +1,9 @@
 description="Xorg evdev input drivers"
-packager="spiky <spiky@nutyx.org>"
+packager="tnut <tnut@nutyx.org>"
 
 name=xorg-xf86-input-evdev
 version=2.11.0
+release=2
 
 _name=${name/xorg-/}
 makedepends=(mtdev libevdev xorg-server)
