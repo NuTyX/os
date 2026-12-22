@@ -1,7 +1,8 @@
 description="Generic input driver for Xorg server based on libinput."
-packager="spiky <spiky@nutyx.org>"
+packager="tnut <tnut@nutyx.org>"
 name=xorg-xf86-input-libinput
 version=1.5.0
+release=2
 _name=${name/xorg-/}
 makedepends=(xorg-server libinput)
 
