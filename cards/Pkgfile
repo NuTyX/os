@@ -16,13 +16,12 @@ PKGMK_GROUPS=(devel doc man lib)
 PKGMK_LOCALES=()
 
 name=cards
-version=3.8-rc3
-release=2
-tag=d85f45b
+version=3.8.0
+release=1
 
 set=(chroot)
 
-# [ "$release" != "1" ] &&  patchname="$name-$version-consolidate-$release.patch"
+[ "$release" != "1" ] &&  patchname="$name-$version-consolidate-$release.patch"
 
 source=($url.git)
 
