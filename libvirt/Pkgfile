@@ -3,8 +3,8 @@ url="https://libvirt.org/"
 
 licens="GPL2"
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Yaolinux,DocWOPR,Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Yaolinux,DocWOPR,Spiky"
 
 makedepends=(bash-completion bridge-utils cyrus-sasl dbus
              fuse gettext gnutls libcap-ng libgcrypt libnl
@@ -17,6 +17,7 @@ run=(qemu dmidecode dnsmasq iptables)
 
 name=libvirt
 version=12.10.0
+release=2
 
 PKGMK_GROUPS=(doc man devel)
 
