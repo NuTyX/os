@@ -10,7 +10,7 @@ name=python-docutils
 _name="docutils"
 alias=(${_name})
 
-version=0.23.1
+version=0.23.2
 
 source=(https://downloads.sourceforge.net/docutils/docutils-$version.tar.gz)
 
