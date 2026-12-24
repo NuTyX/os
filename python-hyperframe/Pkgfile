@@ -1,8 +1,8 @@
 description='HTTP/2 framing layer for Python'
 url='https://pypi.org/project/hyperframe/'
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 makedepends=(python-setuptools)
 
@@ -10,8 +10,7 @@ name=python-hyperframe
 _name="hyperframe"
 alias=(${_name})
 
-version=6.1.0
-release=4
+version=6.2.1
 
 source=(https://github.com/python-hyper/hyperframe/archive/refs/tags/v$version.tar.gz)
 
