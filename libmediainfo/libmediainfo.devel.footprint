@@ -1,5 +1,7 @@
 drwxr-xr-x	root/root	usr/include/
 drwxr-xr-x	root/root	usr/include/MediaInfo/
+-rw-r--r--	root/root	usr/include/MediaInfo/CountMessages.h
+-rw-r--r--	root/root	usr/include/MediaInfo/CountPlural.h
 -rw-r--r--	root/root	usr/include/MediaInfo/ExternalCommandHelpers.h
 -rw-r--r--	root/root	usr/include/MediaInfo/File_Dummy.h
 -rw-r--r--	root/root	usr/include/MediaInfo/File_Other.h
@@ -19,6 +21,9 @@ drwxr-xr-x	root/root	usr/include/MediaInfo/
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Config.h
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Config_MediaInfo.h
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Config_PerPackage.h
+-rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Conformance.h
+-rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Conformance_EbuQc.h
+-rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Conformance_List.h
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Const.h
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Events.h
 -rw-r--r--	root/root	usr/include/MediaInfo/MediaInfo_Events_Internal.h
