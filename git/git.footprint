@@ -272,6 +272,7 @@ drwxr-xr-x	root/root	usr/share/git-gui/lib/
 -rw-r--r--	root/root	usr/share/git-gui/lib/merge.tcl
 -rw-r--r--	root/root	usr/share/git-gui/lib/mergetool.tcl
 drwxr-xr-x	root/root	usr/share/git-gui/lib/msgs/
+-rw-r--r--	root/root	usr/share/git-gui/lib/msgs/af.msg
 -rw-r--r--	root/root	usr/share/git-gui/lib/msgs/bg.msg
 -rw-r--r--	root/root	usr/share/git-gui/lib/msgs/de.msg
 -rw-r--r--	root/root	usr/share/git-gui/lib/msgs/el.msg
@@ -305,6 +306,7 @@ drwxr-xr-x	root/root	usr/share/git-gui/lib/msgs/
 drwxr-xr-x	root/root	usr/share/gitk/
 drwxr-xr-x	root/root	usr/share/gitk/lib/
 drwxr-xr-x	root/root	usr/share/gitk/lib/msgs/
+-rw-r--r--	root/root	usr/share/gitk/lib/msgs/af.msg
 -rw-r--r--	root/root	usr/share/gitk/lib/msgs/bg.msg
 -rw-r--r--	root/root	usr/share/gitk/lib/msgs/ca.msg
 -rw-r--r--	root/root	usr/share/gitk/lib/msgs/de.msg

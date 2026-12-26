@@ -553,6 +553,7 @@ drwxr-xr-x	root/root	usr/share/doc/git/RelNotes/
 -rw-r--r--	root/root	usr/share/doc/git/RelNotes/2.9.3.adoc
 -rw-r--r--	root/root	usr/share/doc/git/RelNotes/2.9.4.adoc
 -rw-r--r--	root/root	usr/share/doc/git/RelNotes/2.9.5.adoc
+-rw-r--r--	root/root	usr/share/doc/git/RelNotes/2.98.0.adoc
 -rw-r--r--	root/root	usr/share/doc/git/ReviewingGuidelines.html
 -rw-r--r--	root/root	usr/share/doc/git/SubmittingPatches.html
 -rw-r--r--	root/root	usr/share/doc/git/ToolsForGit.html
@@ -750,6 +751,7 @@ drwxr-xr-x	root/root	usr/share/doc/git/RelNotes/
 -rw-r--r--	root/root	usr/share/doc/git/gitignore.html
 -rw-r--r--	root/root	usr/share/doc/git/gitk.html
 -rw-r--r--	root/root	usr/share/doc/git/gitmailmap.html
+-rw-r--r--	root/root	usr/share/doc/git/gitmergeconflicts.html
 -rw-r--r--	root/root	usr/share/doc/git/gitmodules.html
 -rw-r--r--	root/root	usr/share/doc/git/gitnamespaces.html
 -rw-r--r--	root/root	usr/share/doc/git/gitpacking.html
@@ -761,6 +763,7 @@ drwxr-xr-x	root/root	usr/share/doc/git/RelNotes/
 -rw-r--r--	root/root	usr/share/doc/git/gitremote-helpers.html
 -rw-r--r--	root/root	usr/share/doc/git/gitrepository-layout.html
 -rw-r--r--	root/root	usr/share/doc/git/gitrevisions.html
+-rw-r--r--	root/root	usr/share/doc/git/gitsecurityboundary.html
 -rw-r--r--	root/root	usr/share/doc/git/gitsubmodules.html
 -rw-r--r--	root/root	usr/share/doc/git/gittutorial-2.html
 -rw-r--r--	root/root	usr/share/doc/git/gittutorial.html
@@ -1004,10 +1007,12 @@ drwxr-xr-x	root/root	usr/share/doc/git/man7/
 -rw-r--r--	root/root	usr/share/doc/git/man7/giteveryday.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitfaq.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitglossary.7
+-rw-r--r--	root/root	usr/share/doc/git/man7/gitmergeconflicts.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitnamespaces.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitpacking.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitremote-helpers.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitrevisions.7
+-rw-r--r--	root/root	usr/share/doc/git/man7/gitsecurityboundary.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gitsubmodules.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gittutorial-2.7
 -rw-r--r--	root/root	usr/share/doc/git/man7/gittutorial.7
@@ -1037,6 +1042,8 @@ drwxr-xr-x	root/root	usr/share/doc/git/technical/
 -rw-r--r--	root/root	usr/share/doc/git/technical/bundle-uri.html
 -rw-r--r--	root/root	usr/share/doc/git/technical/commit-graph.adoc
 -rw-r--r--	root/root	usr/share/doc/git/technical/commit-graph.html
+-rw-r--r--	root/root	usr/share/doc/git/technical/connectivity-check.adoc
+-rw-r--r--	root/root	usr/share/doc/git/technical/connectivity-check.html
 -rw-r--r--	root/root	usr/share/doc/git/technical/directory-rename-detection.adoc
 -rw-r--r--	root/root	usr/share/doc/git/technical/directory-rename-detection.html
 -rw-r--r--	root/root	usr/share/doc/git/technical/hash-function-transition.adoc

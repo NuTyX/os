@@ -201,10 +201,12 @@ drwxrwxr-x	root/root	usr/share/man/man7/
 -rw-rw-r--	root/root	usr/share/man/man7/giteveryday.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitfaq.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitglossary.7.gz
+-rw-rw-r--	root/root	usr/share/man/man7/gitmergeconflicts.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitnamespaces.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitpacking.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitremote-helpers.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitrevisions.7.gz
+-rw-rw-r--	root/root	usr/share/man/man7/gitsecurityboundary.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gitsubmodules.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gittutorial-2.7.gz
 -rw-rw-r--	root/root	usr/share/man/man7/gittutorial.7.gz
