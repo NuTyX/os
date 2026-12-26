@@ -1,14 +1,13 @@
 description="A C library for reading, creating, and modifying zip archives"
 url="http://www.nih.at/libzip/index.html"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Tnut"
 
 makedepends=(cmake)
 
 name=libzip
-version=1.11.4
-release=2
+version=1.12.1
 
 source=(http://www.nih.at/$name/$name-$version.tar.xz)
 

@@ -10,7 +10,6 @@ drwxr-xr-x	root/root	usr/lib/cmake/libzip/
 -rw-r--r--	root/root	usr/lib/cmake/libzip/libzip-targets-noconfig.cmake
 -rw-r--r--	root/root	usr/lib/cmake/libzip/libzip-targets.cmake
 drwxr-xr-x	root/root	usr/lib/cmake/libzip/modules/
--rw-r--r--	root/root	usr/lib/cmake/libzip/modules/FindMbedTLS.cmake
 -rw-r--r--	root/root	usr/lib/cmake/libzip/modules/FindNettle.cmake
 -rw-r--r--	root/root	usr/lib/cmake/libzip/modules/Findzstd.cmake
 drwxr-xr-x	root/root	usr/lib/pkgconfig/
