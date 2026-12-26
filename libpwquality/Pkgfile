@@ -1,30 +1,27 @@
 description="Library for password quality checking and generating random passwords"
 url="https://fedorahosted.org/libpwquality/"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Pierre,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Pierre,Tnut"
 
 makedepends=(autoconf libtool python-setuptools
-             pam python cracklib)
+             pam python cracklib python-build python-installer)
 
 name=libpwquality
-version=1.4.5
-release=6
+version=1.5.0
 
-source=(python.patch
-        https://github.com/$name/$name/releases/download/$name-$version/$name-$version.tar.bz2)
-prepare() {
- cd $name-$version
- patch -Np1 -i ../python.patch
- autoreconf -fi
-}
+source=(https://github.com/$name/$name/releases/download/$name-$version/$name-$version.tar.bz2)
+
 build() {
 cd $name-$version
 ./configure --prefix=/usr      \
 --sysconfdir=/etc              \
 --localstatedir=/var           \
---with-securedir=/usr/lib/security \
---with-python-binary=python3
+--with-securedir=/usr/lib/security
+
 make
+pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir $PWD/python
+
 make DESTDIR=$PKG install
+pip3 install --no-index --find-links dist --no-user pwquality
 }
