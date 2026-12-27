@@ -7,8 +7,7 @@ contributors="Greg,Tnut"
 makedepends=(python libxslt docbook-xsl)
 
 name=tdb
-version=1.4.15
-release=2
+version=1.4.16
 
 source=(https://samba.org/ftp/${name}/${name}-${version}.tar.gz)
 
