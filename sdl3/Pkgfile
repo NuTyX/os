@@ -1,0 +1,33 @@
+description='A library for portable low-level access to a video framebuffer, audio output, mouse, and keyboard (Version 3)'
+url='https://www.libsdl.org'
+
+packager="spiky <spiky@nutyx.org>"
+contributors=""
+
+makedepends=(cmake ninja xorg-libxext xorg-libxrender xorg-libx11
+             xorg-libxcursor alsa-lib mesa pulseaudio
+             xorg-libxrandr xorg-libxinerama libxkbcommon wayland)
+
+name=sdl3
+version=3.4.22
+
+source=(https://www.libsdl.org/release/SDL3-3.4.22.tar.gz)
+
+build() {
+CFLAGS+=" -ffat-lto-objects"
+  cd SDL3-$version
+
+  mkdir build 
+  cd build
+  
+  cmake -D CMAKE_INSTALL_PREFIX=/usr \
+        -D CMAKE_BUILD_TYPE=Release  \
+        -D SDL_STATIC=OFF \
+        -D SDL_TEST_LIBRARY=OFF      \
+        -D SDL_RPATH=OFF \
+        ..
+ make
+
+
+  make DESTDIR=$PKG install
+}

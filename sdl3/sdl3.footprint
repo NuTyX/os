@@ -1,0 +1,9 @@
+drwxr-xr-x	root/root	usr/
+drwxr-xr-x	root/root	usr/lib/
+lrwxrwxrwx	root/root	usr/lib/libSDL3.so -> libSDL3.so.0
+lrwxrwxrwx	root/root	usr/lib/libSDL3.so.0 -> libSDL3.so.0.4.22
+-rwxr-xr-x	root/root	usr/lib/libSDL3.so.0.4.22
+drwxr-xr-x	root/root	usr/share/
+drwxr-xr-x	root/root	usr/share/licenses/
+drwxr-xr-x	root/root	usr/share/licenses/SDL3/
+-rw-r--r--	root/root	usr/share/licenses/SDL3/LICENSE.txt
