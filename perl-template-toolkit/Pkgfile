@@ -8,6 +8,9 @@ run=(perl-appconfig)
 
 name=perl-template-toolkit
 version=3.107
+release=2
+
+PKGMK_KEEP_SOURCES=no
 
 source=(https://github.com/cpan-authors/Template2/archive/refs/tags/v$version.tar.gz)
 prepare() {
