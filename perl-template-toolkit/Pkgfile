@@ -1,19 +1,21 @@
 description="Perl template processing system"
 url="https://metacpan.org/pod/Template::Toolkit"
-packager="tnut <tnut@nutyx.org>"
-contributors="Rems,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Rems,Tnut"
 
 makedepends=(perl-appconfig)
 run=(perl-appconfig)
 
 name=perl-template-toolkit
-version=3.106
-release=2
+version=3.107
 
-source=(https://cpan.metacpan.org/authors/id/T/TO/TODDR/Template-Toolkit-$version.tar.gz)
+source=(https://github.com/cpan-authors/Template2/archive/refs/tags/v$version.tar.gz)
+prepare() {
+mv Template2-$version $name-$version
+}
 
 build() {
-	cd Template-Toolkit-$version
+	cd $name-$version
 
         perl Makefile.PL INSTALLDIRS=vendor TT_ACCEPT=y
 

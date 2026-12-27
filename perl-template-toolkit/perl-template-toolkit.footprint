@@ -36,6 +36,7 @@ drwxr-xr-x	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Manual/
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Manual/VMethods.pod
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Manual/Variables.pod
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Manual/Views.pod
+-r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Map.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Modules.pod
 drwxr-xr-x	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Namespace/
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Template/Namespace/Constants.pm
