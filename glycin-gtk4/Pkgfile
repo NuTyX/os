@@ -6,6 +6,7 @@ contributors="Tnut"
 
 name=glycin-gtk4
 version=2.2.6
+release=2
 
 makedepends=(gtk4 glycin)
 
