@@ -6,10 +6,10 @@ license="GPL2"
 packager="spiky <spiky@nutyx.org>"
 contributors="Pierre,Tnut"
 
-makedepends=(eigen3 gtest sdl fftw libepoxy)
+makedepends=(eigen3 gtest sdl3 fftw libepoxy)
 
 name=movit
-version=1.7.2
+version=1.7.3
 
 source=(https://movit.sesse.net/$name-$version.tar.gz)
 
