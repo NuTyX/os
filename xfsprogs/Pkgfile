@@ -7,7 +7,7 @@ packager="spiky <spiky@nutyx.org>"
 makedepends=(git gzip gettext inih util-linux liburcu systemd)
 
 name=xfsprogs
-version=7.2.1
+version=7.3.0
 
 PKGMK_GROUPS=(man doc devel)
 
