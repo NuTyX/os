@@ -8,7 +8,7 @@ makedepends=(ninja meson zathura appstream)
 run=( poppler-glib)
 
 name=zathura-pdf-poppler
-version=2026.07.18
+version=2026.12.22
 
 source=(${url}/download/${name}-${version}.tar.xz)
 
