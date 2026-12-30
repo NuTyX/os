@@ -1,14 +1,14 @@
 description="Synchronizing files over a network by sending just the differences in the files."
 url="https://samba.anu.edu.au/rsync/"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 makedepends=(libidn2)
 run=(shadow)
 
 name=rsync
-version=3.5.2
+version=3.5.3
 
 scriptsversion=20260315
 
