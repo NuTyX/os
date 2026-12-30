@@ -1,22 +1,21 @@
 description='Manipulate well-formed Roman numerals'
 url='https://github.com/AA-Turner/roman-numerals/'
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Tnut"
 
 makedepends=(python-flit-core python-build python-installer python-wheel)
 
 name=python-roman-numerals-py
-_name="roman_numerals_py"
+_name="roman-numerals"
 alias=(${_name})
 
-version=3.1.0
-release=4
+version=4.1.0
 
-source=(https://pypi.org/packages/source/r/roman_numerals_py/roman_numerals_py-$version.tar.gz)
+source=(https://github.com/AA-Turner/roman-numerals/archive/refs/tags/v$version.tar.gz)
 
 build() {
-cd ${_name}-$version
+cd ${_name}-$version/python
 
   pip3 wheel -w dist \
     --no-build-isolation \
