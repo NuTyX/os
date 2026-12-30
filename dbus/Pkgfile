@@ -19,6 +19,7 @@ set=(core)
 
 name=dbus
 version=1.16.6
+release=3
 
 PKGMK_GROUPS=(doc devel)
 PKGMK_MESON_OPTIONS="--wrap-mode=nofallback"
