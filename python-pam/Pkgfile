@@ -1,20 +1,19 @@
 description=' Pure Python interface to the Pluggable Authentication Modules system on Linux.'
 url='https://github.com/FirefighterBlu3/python-pam'
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Fanch,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Fanch,Tnut"
 
-makedepends=(python-setuptools python-wheel pam)
+makedepends=(python-setuptools python-wheel pam python-poetry-core)
 
 name=python-pam
 _name="python-pam"
 alias=(${_name})
 
-version=2.0.2
-release=7
+version=2.1.3
 
 
-source=(https://files.pythonhosted.org/packages/source/${name:0:1}/$name/$name-$version.tar.gz)
+source=(https://github.com/FirefighterBlu3/python-pam/archive/refs/tags/v2.1.3.tar.gz)
 
 build() {
 

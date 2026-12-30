@@ -12,12 +12,11 @@ drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/pam/__pycache__/
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/pam/__pycache__/version.cpython-315.pyc
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/pam/pam.py
 -rw-r--r--	root/root	usr/lib/python3.15/site-packages/pam/version.py
-drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/INSTALLER
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/METADATA
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/RECORD
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/REQUESTED (EMPTY)
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/WHEEL
-drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/licenses/
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/licenses/LICENSE
--rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.0.2.dist-info/top_level.txt
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/INSTALLER
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/METADATA
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/RECORD
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/REQUESTED (EMPTY)
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/WHEEL
+drwxr-xr-x	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/licenses/
+-rw-r--r--	root/root	usr/lib/python3.15/site-packages/python_pam-2.1.3.dist-info/licenses/LICENSE
