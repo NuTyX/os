@@ -3,12 +3,12 @@ url="http://freetype.org/jam/"
 
 license="custom"
 
-packager="tnut <tnut@nutyx.org>"
-contributors="Chris Farrell,Spiky"
+packager="spiky <spiky@nutyx.org>"
+contributors="Chris,Farrell,Tnut"
 
 name=ftjam
 version=2.5.3rc2
-release=3
+release=4
 source=(https://www.mirrorservice.org/sites/download.salixos.org/i486/14.0/source/d/ftjam/$name-$version.tar.bz2
         $name-$version-consolidate-1.patch)
 prepare() {
