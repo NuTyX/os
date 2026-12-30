@@ -6,6 +6,7 @@ drwxr-xr-x	root/root	etc/X11/xinit/xinitrc.d/
 drwxr-xr-x	root/root	etc/binfmt.d/
 drwx------	root/root	etc/credstore.encrypted/
 drwx------	root/root	etc/credstore/
+drwxr-xr-x	root/root	etc/machine-tags.d/
 drwxr-xr-x	root/root	etc/modules-load.d/
 drwxr-xr-x	root/root	etc/pam.d/
 -rw-r--r--	root/root	etc/pam.d/systemd-run0
@@ -86,6 +87,7 @@ lrwxrwxrwx	root/root	usr/bin/systemd-confext -> systemd-sysext
 -rwxr-xr-x	root/root	usr/bin/systemd-id128
 -rwxr-xr-x	root/root	usr/bin/systemd-inhibit
 -rwxr-xr-x	root/root	usr/bin/systemd-machine-id-setup
+-rwxr-xr-x	root/root	usr/bin/systemd-manifest
 -rwxr-xr-x	root/root	usr/bin/systemd-mount
 -rwxr-xr-x	root/root	usr/bin/systemd-mstack
 -rwxr-xr-x	root/root	usr/bin/systemd-mute-console
@@ -119,11 +121,12 @@ lrwxrwxrwx	root/root	usr/lib/environment.d/99-environment.conf -> ../../../etc/e
 -rwxr-xr-x	root/root	usr/lib/libnss_resolve.so.2
 -rwxr-xr-x	root/root	usr/lib/libnss_systemd.so.2
 lrwxrwxrwx	root/root	usr/lib/libsystemd.so -> libsystemd.so.0
-lrwxrwxrwx	root/root	usr/lib/libsystemd.so.0 -> libsystemd.so.0.45.0
--rwxr-xr-x	root/root	usr/lib/libsystemd.so.0.45.0
+lrwxrwxrwx	root/root	usr/lib/libsystemd.so.0 -> libsystemd.so.0.46.0
+-rwxr-xr-x	root/root	usr/lib/libsystemd.so.0.46.0
 lrwxrwxrwx	root/root	usr/lib/libudev.so -> libudev.so.1
-lrwxrwxrwx	root/root	usr/lib/libudev.so.1 -> libudev.so.1.7.15
--rwxr-xr-x	root/root	usr/lib/libudev.so.1.7.15
+lrwxrwxrwx	root/root	usr/lib/libudev.so.1 -> libudev.so.1.7.16
+-rwxr-xr-x	root/root	usr/lib/libudev.so.1.7.16
+drwxr-xr-x	root/root	usr/lib/machine-tags.d/
 drwxr-xr-x	root/root	usr/lib/modprobe.d/
 -rw-r--r--	root/root	usr/lib/modprobe.d/README
 -rw-r--r--	root/root	usr/lib/modprobe.d/systemd.conf
@@ -158,8 +161,8 @@ drwxr-xr-x	root/root	usr/lib/systemd/catalog/
 drwxr-xr-x	root/root	usr/lib/systemd/initrd-preset/
 -rw-r--r--	root/root	usr/lib/systemd/initrd-preset/90-systemd.preset
 -rw-r--r--	root/root	usr/lib/systemd/initrd-preset/99-default.preset
--rwxr-xr-x	root/root	usr/lib/systemd/libsystemd-core-262.so
--rwxr-xr-x	root/root	usr/lib/systemd/libsystemd-shared-262.so
+-rwxr-xr-x	root/root	usr/lib/systemd/libsystemd-core-263.so
+-rwxr-xr-x	root/root	usr/lib/systemd/libsystemd-shared-263.so
 drwxr-xr-x	root/root	usr/lib/systemd/network/
 -rw-r--r--	root/root	usr/lib/systemd/network/80-6rd-tunnel.link
 -rw-r--r--	root/root	usr/lib/systemd/network/80-6rd-tunnel.network
@@ -358,6 +361,7 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-storage
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-storage-fs.socket -> ../systemd-storage-fs.socket
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-sysext.socket -> ../systemd-sysext.socket
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-sysinstall.socket -> ../systemd-sysinstall.socket
+lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-timedated.socket -> ../systemd-timedated.socket
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-udevd-kernel.socket -> ../systemd-udevd-kernel.socket
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sockets.target.wants/systemd-udevd-varlink.socket -> ../systemd-udevd-varlink.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/soft-reboot.target
@@ -390,6 +394,7 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-journal
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-journal-flush.service -> ../systemd-journal-flush.service
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-journald.service -> ../systemd-journald.service
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-machine-id-commit.service -> ../systemd-machine-id-commit.service
+lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-machine-tags.service -> ../systemd-machine-tags.service
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-modules-load.service -> ../systemd-modules-load.service
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-random-seed.service -> ../systemd-random-seed.service
 lrwxrwxrwx	root/root	usr/lib/systemd/system/sysinit.target.wants/systemd-repart.service -> ../systemd-repart.service
@@ -457,6 +462,7 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/system-update-pre.target.wants/syste
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journalctl@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald-audit.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald-dev-log.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald-metrics.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald-sync@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald-varlink@.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald.service
@@ -465,11 +471,13 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/system-update-pre.target.wants/syste
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-journald@.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-kexec.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-localed.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-logind-metrics.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-logind-varlink.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-logind.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-loop@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-machine-id-commit.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-machine-tag@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-machine-tags.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-machined.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-machined.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-modules-load.service
@@ -506,8 +514,18 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/system-update-pre.target.wants/syste
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-basic@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-cgroup.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-cgroup@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-diskhealth.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-diskhealth@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-diskspace.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-diskspace@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-files.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-files@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-hwmon.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-hwmon@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-netstat.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-netstat@.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-power-source.socket
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-power-source@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-sign-plain.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-sign-plain@.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-report-sign-tsm.socket
@@ -541,6 +559,7 @@ lrwxrwxrwx	root/root	usr/lib/systemd/system/system-update-pre.target.wants/syste
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-sysusers.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-time-wait-sync.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-timedated.service
+-rw-r--r--	root/root	usr/lib/systemd/system/systemd-timedated.socket
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-timesyncd.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-tmpfiles-clean.service
 -rw-r--r--	root/root	usr/lib/systemd/system/systemd-tmpfiles-clean.timer
@@ -606,7 +625,7 @@ drwxr-xr-x	root/root	usr/lib/systemd/system/user@0.service.d/
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-mountfsd
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-mountwork
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-network-generator
--rwxr-xr-x	root/root	usr/lib/systemd/systemd-networkd
+lrwxrwxrwx	root/root	usr/lib/systemd/systemd-networkd -> ../../bin/networkctl
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-networkd-wait-online
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-nsresourced
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-nsresourcework
@@ -620,7 +639,12 @@ drwxr-xr-x	root/root	usr/lib/systemd/system/user@0.service.d/
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-basic
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-cgroup
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-diskhealth
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-diskspace
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-files
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-hwmon
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-netstat
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-power-source
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-sign-plain
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-report-sign-tsm
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-resolved
@@ -642,6 +666,7 @@ lrwxrwxrwx	root/root	usr/lib/systemd/systemd-sysroot-fstab-check -> system-gener
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-timesyncd
 lrwxrwxrwx	root/root	usr/lib/systemd/systemd-udevd -> ../../bin/udevadm
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-update-done
+-rwxr-xr-x	root/root	usr/lib/systemd/systemd-update-helper
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-update-utmp
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-user-runtime-dir
 -rwxr-xr-x	root/root	usr/lib/systemd/systemd-user-sessions
@@ -658,6 +683,10 @@ drwxr-xr-x	root/root	usr/lib/systemd/user-generators/
 drwxr-xr-x	root/root	usr/lib/systemd/user-preset/
 -rw-r--r--	root/root	usr/lib/systemd/user-preset/90-systemd.preset
 drwxr-xr-x	root/root	usr/lib/systemd/user/
+drwxr-xr-x	root/root	usr/lib/systemd/user/app-.scope.d/
+-rw-r--r--	root/root	usr/lib/systemd/user/app-.scope.d/10-defaults.conf
+drwxr-xr-x	root/root	usr/lib/systemd/user/app-.service.d/
+-rw-r--r--	root/root	usr/lib/systemd/user/app-.service.d/10-defaults.conf
 -rw-r--r--	root/root	usr/lib/systemd/user/app.slice
 -rw-r--r--	root/root	usr/lib/systemd/user/background.slice
 -rw-r--r--	root/root	usr/lib/systemd/user/basic.target
@@ -768,12 +797,14 @@ drwxr-xr-x	root/root	usr/lib/udev/hwdb.d/
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-autosuspend-chromiumos.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-autosuspend-fingerprint-reader.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-autosuspend.hwdb
+-rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-block.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-evdev.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-input-id.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-keyboard.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-seat.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-sensor.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-tpm2.hwdb
+-rw-r--r--	root/root	usr/lib/udev/hwdb.d/60-usb-interface.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/70-analyzers.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/70-av-production.hwdb
 -rw-r--r--	root/root	usr/lib/udev/hwdb.d/70-cameras.hwdb
@@ -813,9 +844,11 @@ drwxr-xr-x	root/root	usr/lib/udev/rules.d/
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-persistent-storage-mtd.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-persistent-storage-tape.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-persistent-storage.rules
+-rw-r--r--	root/root	usr/lib/udev/rules.d/60-persistent-usb.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-persistent-v4l.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-sensor.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/60-serial.rules
+-rw-r--r--	root/root	usr/lib/udev/rules.d/61-block-hwdb.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/64-btrfs.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/65-integration.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/70-camera.rules
@@ -832,6 +865,7 @@ drwxr-xr-x	root/root	usr/lib/udev/rules.d/
 -rw-r--r--	root/root	usr/lib/udev/rules.d/78-sound-card.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/80-drivers.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/80-net-setup-link.rules
+-rw-r--r--	root/root	usr/lib/udev/rules.d/80-thunderbolt.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/81-net-bridge.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/81-net-dhcp.rules
 -rw-r--r--	root/root	usr/lib/udev/rules.d/82-net-auto-link-local.rules
@@ -871,8 +905,12 @@ drwxr-xr-x	root/root	usr/share/bash-completion/completions/
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-dissect
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-hwdb
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-id128
+-rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-manifest
+-rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-notify
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-nspawn
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-path
+-rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-pty-forward
+-rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-repart
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-resolve
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-run
 -rw-r--r--	root/root	usr/share/bash-completion/completions/systemd-sysext
@@ -963,6 +1001,7 @@ drwxr-xr-x	root/root	usr/share/mime/packages/
 -rw-r--r--	root/root	usr/share/mime/packages/io.systemd.xml
 drwxr-xr-x	root/root	usr/share/polkit-1/
 drwxr-xr-x	root/root	usr/share/polkit-1/actions/
+-rw-r--r--	root/root	usr/share/polkit-1/actions/io.systemd.VarlinkMonitor.policy
 -rw-r--r--	root/root	usr/share/polkit-1/actions/io.systemd.ask-password.policy
 -rw-r--r--	root/root	usr/share/polkit-1/actions/io.systemd.credentials.policy
 -rw-r--r--	root/root	usr/share/polkit-1/actions/io.systemd.mount-file-system.policy
@@ -1013,14 +1052,19 @@ drwxr-xr-x	root/root	usr/share/zsh/site-functions/
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-analyze
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-delta
+-rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-dissect
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-hwdb
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-id128
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-inhibit
+-rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-manifest
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-nspawn
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-path
+-rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-pty-forward
+-rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-repart
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-run
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-sysinstall
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-tmpfiles
+-rw-r--r--	root/root	usr/share/zsh/site-functions/_systemd-vpick
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_timedatectl
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_udevadm
 -rw-r--r--	root/root	usr/share/zsh/site-functions/_userdbctl
