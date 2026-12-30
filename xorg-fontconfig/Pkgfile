@@ -7,7 +7,7 @@ contributors="Pierre,Greg,Tnut"
 name=xorg-fontconfig
 _name=fontconfig
 alias=(fontconfig)
-version=2.18.4
+version=2.19.0
 
 makedepends=(util-linux gperf freetype expat libpng python meson)
 
