@@ -6,6 +6,6 @@ packager="spiky <spiky@nutyx.org>"
 makedepends=(autoconf)
 
 name=autoconf-archive
-version=2026.11.11
+version=2026.12.26
 
 source=(http://ftpmirror.gnu.org/$name/$name-$version.tar.xz)
