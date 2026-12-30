@@ -21,6 +21,7 @@ set=(core)
 
 name=systemd
 version=263
+release=2
 
 source=(https://anduin.linuxfromscratch.org/LFS/systemd-man-pages-262.2.tar.xz
         https://github.com/systemd/systemd/archive/v$version/$name-$version.tar.gz)
@@ -35,8 +36,8 @@ PKGMK_MESON_OPTIONS="-Ddefault-dnssec=no -Ddev-kvm-mode=0660 \
 
 prepare() {
   cd $name-$version
-#  sed -i "s@=/lib/modules@=/usr/lib/modules@" \
-#  units/kmod-static-nodes.service.in
+  sed -i "s@=/lib/modules@=/usr/lib/modules@" \
+  units/kmod-static-nodes.service
 
   sed -e 's/GROUP="render"/GROUP="video"/' \
   -e 's/GROUP="sgx", //'                   \
