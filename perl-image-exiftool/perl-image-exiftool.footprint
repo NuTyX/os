@@ -96,6 +96,7 @@ drwxr-xr-x	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Charset/
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/GIMP.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/GM.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/GPS.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Garmin.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/GeoTiff.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Geolocation.dat
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Geolocation.pm
@@ -164,6 +165,7 @@ drwxr-xr-x	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Lang/
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/MakerNotes.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Matroska.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Microsoft.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Mini.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Minolta.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/MinoltaRaw.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Motorola.pm
@@ -235,6 +237,7 @@ drwxr-xr-x	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Lang/
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Unknown.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/VCard.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Validate.pm
+-r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Vivo.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/Vorbis.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/WPG.pm
 -r--r--r--	root/root	usr/lib/perl5/5.44/vendor_perl/Image/ExifTool/WTV.pm
