@@ -1,5 +1,5 @@
 description="Provides a simple foundation for reading DVD video disks"
-url="https://www.videolan.org/developers/libdvdnav.html"
+url="https://code.videolan.org/videolan/libdvdread"
 
 license="GPL2"
 
@@ -9,9 +9,9 @@ contributors="Pierre,Tnut"
 makedepends=(meson python)
 
 name=libdvdread
-version=7.1.1
+version=7.1.2
 
-source=(https://get.videolan.org/$name/$version/$name-$version.tar.xz)
+source=(https://code.videolan.org/videolan/libdvdread/-/archive/$version/libdvdread-$version.tar)
 
 prepare() {
 cd $name-$version
