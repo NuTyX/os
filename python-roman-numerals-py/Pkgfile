@@ -1,8 +1,8 @@
 description='Manipulate well-formed Roman numerals'
 url='https://github.com/AA-Turner/roman-numerals/'
 
-packager="spiky <spiky@nutyx.org>"
-contributors="Tnut"
+packager="tnut <tnut@nutyx.org>"
+contributors="Spiky"
 
 makedepends=(python-flit-core python-build python-installer python-wheel)
 
@@ -11,6 +11,9 @@ _name="roman-numerals"
 alias=(${_name})
 
 version=4.1.0
+release=2
+
+PKGMK_KEEP_SOURCES="no"
 
 source=(https://github.com/AA-Turner/roman-numerals/archive/refs/tags/v$version.tar.gz)
 
