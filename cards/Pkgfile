@@ -17,10 +17,12 @@ PKGMK_LOCALES=()
 
 name=cards
 version=3.8.2
+release=2
+tag=44cd1f6
 
 set=(chroot)
 
-[ "$release" != "1" ] &&  patchname="$name-$version-consolidate-$release.patch"
+#[ "$release" != "1" ] &&  patchname="$name-$version-consolidate-$release.patch"
 
 source=($url.git)
 
